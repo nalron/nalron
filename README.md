@@ -1,16 +1,32 @@
-## Hi there 👋
+# Nalron
 
-<!--
-**nalron/nalron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Entrepreneur · Product · Data & AI**
 
-Here are some ideas to get you started:
+I build products and businesses at the intersection of technology, data and real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My background spans entrepreneurship, business, product, data and AI — with a focus on turning complex problems into useful systems.
+
+## Currently building
+
+### [BleedRate](https://bleedrate.io)
+
+AI-powered trading performance diagnostics designed to look beyond wins and losses and help traders better understand the quality, consistency and context of their decisions.
+
+**Trading performance, explained.**
+
+## Background
+
+My work and projects span:
+
+- Product & entrepreneurship
+- Data Science & Machine Learning
+- Decision systems
+- Analytics & forecasting
+- AI-powered products
+
+## Links
+
+- [BleedRate](https://bleedrate.io)
+- [Nalron](https://nalron.com)
+- [LinkedIn](https://www.linkedin.com/in/nicolaspasero/)
+- [X](https://x.com/nalron_)
